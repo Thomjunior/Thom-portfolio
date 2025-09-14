@@ -1,0 +1,22 @@
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import About from './components/About/About'
+import Services from './components/Services/Services'
+import MyWork from './components/MyWork/MyWork'
+import Contact from './components/contact/Contact'
+import Footer from './components/Footer/Footer'
+
+function App() {
+  return (
+    <div>
+      <Navbar />
+      <Hero />
+      <About />
+      <Services />
+      <MyWork />
+      <Contact />
+      <Footer />
+    </div>
+  )
+}
+export default App
